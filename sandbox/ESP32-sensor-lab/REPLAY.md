@@ -121,4 +121,8 @@ The parentheses in `(sample - 1) * interval_seconds` make subtraction happen fir
 
 **What I learned**
 
+**I learned how to read CSV data in Python and give each sensor reading its own timestamp and ID. That part was fun, even though it was a bit hard because I’m still getting used to Python syntax.**
+
 **My experience**
+
+**It took me a while to follow what was happening in the loop. I could see the ID and timestamp in the output, but figuring out how the code put them together was the tricky part for me.**
