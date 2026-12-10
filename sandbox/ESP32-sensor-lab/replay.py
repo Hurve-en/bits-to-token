@@ -11,7 +11,7 @@ device_id = "room-01"
 recording = "day02"
 
 simulated_start = datetime(2026, 12, 7, 0, 0, tzinfo=timezone.utc)
-interval_seconds = 2
+interval_seconds = 0.5
 
 with csv_path.open(encoding="utf-8", newline="") as file:
     reader = csv.DictReader(file)
@@ -19,7 +19,7 @@ with csv_path.open(encoding="utf-8", newline="") as file:
         sample = int(row["sample"])
         event_id = f"{device_id}-{recording}-{sample:03d}"
         timestamp = simulated_start + timedelta(seconds=(sample - 1) * interval_seconds)
-        payload = {"temperature_c": float(row["temperature_c"])}
+        payload = {"temperature_c": float(row["temperature_c"]) , "humidity_pct": float(row["humidity_pct"])}
         print(payload)
         request = Request(
             "http://127.0.0.1:8000/readings",
