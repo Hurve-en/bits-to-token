@@ -27,7 +27,7 @@ python3 sandbox/ESP32-sensor-lab/replay.py
 
 One line appears about every two seconds. Let the command finish, then run it again. Both runs of the saved script produced the same 23 lines. Wokwi can stay closed throughout.
 
-[Open replay.py](replay.py) · [Open the source CSV](../sample-data/day-02-dht22-readings.csv) · [Day 2 sensor notes](DHT22.md)
+[Open replay.py](../sandbox/ESP32-sensor-lab/replay.py) · [Open the source CSV](../sandbox/sample-data/day-02-dht22-readings.csv) · [Day 2 sensor notes](DHT22.md)
 
 ## Set up the file and the clock
 

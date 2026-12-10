@@ -44,7 +44,7 @@ I ran a MicroPython program on a simulated ESP32 in Wokwi. I changed the wait af
 
 ## How to read the board
 
-![ESP32 development board with seven numbered labels for the power light, connectors, module, USB bridge, buttons and port](assets/esp32-board.png)
+![ESP32 development board with seven numbered labels for the power light, connectors, module, USB bridge, buttons and port](../sandbox/ESP32-sensor-lab/assets/esp32-board.png)
 
 The entire board in the photo is a **development board**. The **ESP32** is the microcontroller, a small computer inside the silver-covered module (③). **MicroPython** is the version of Python running on that computer. **Wokwi** simulates the board so I can run the experiment in my browser.
 
@@ -64,7 +64,7 @@ The entire board in the photo is a **development board**. The **ESP32** is the m
 
 ## My sketch
 
-![My sketch showing the ESP32 running the code, GPIO 2 sending the signal, and the LED lighting up or going dark](assets/day-1-sketch.png)
+![My sketch showing the ESP32 running the code, GPIO 2 sending the signal, and the LED lighting up or going dark](../sandbox/ESP32-sensor-lab/assets/day-1-sketch.png)
 
 ## My code · main.py
 
@@ -99,7 +99,7 @@ while True:
 
 ## Reading my Wokwi screenshot
 
-![My Wokwi run showing the ESP32 and the serial monitor counting nine blinks](assets/day-1-wokwi.png)
+![My Wokwi run showing the ESP32 and the serial monitor counting nine blinks](../sandbox/ESP32-sensor-lab/assets/day-1-wokwi.png)
 
 The board appears above the black **serial monitor**, where the program prints text. The screenshot shows the red power light and the blue LED lit. The monitor shows `Hello, ESP32!` once and the numbered lines from `Blink 1` through `Blink 9`. Each numbered line marks a completed on-and-off cycle.
 

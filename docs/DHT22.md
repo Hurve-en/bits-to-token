@@ -10,11 +10,11 @@ Temperature tells us how warm the air is. Relative humidity tells us how much wa
 
 ### How the sensor connects
 
-![Wokwi simulation with the DHT22 connected to the ESP32 and a 32.5°C reading in the serial monitor](assets/day-2-wokwi-dht22.png)
+![Wokwi simulation with the DHT22 connected to the ESP32 and a 32.5°C reading in the serial monitor](../sandbox/ESP32-sensor-lab/assets/day-2-wokwi-dht22.png)
 
 In this simulation, the red wire supplies 5 V, the green wire carries data to GPIO 16, and the black wire connects to ground. The connection diagram below shows a 3.3 V supply option.
 
-![Connection diagram showing power, data and ground between the DHT22 and ESP32](assets/day-2-dht22-connections.png)
+![Connection diagram showing power, data and ground between the DHT22 and ESP32](../sandbox/ESP32-sensor-lab/assets/day-2-dht22-connections.png)
 
 Follow the middle wire. The sensor and board exchange digital signals on this connection. Pin(16) in the starter code selects the matching ESP32 pin. The sensor also needs power and a shared electrical reference (ground). NC means “no connection.” The diagram groups wires by purpose. Use the printed pin labels to identify them.
 
@@ -69,7 +69,7 @@ The CSV contains all 23 samples from the run. Each row records a sample number, 
 | 9       | 30.8           | 85.44       | 40.0       |
 | 10–23   | 30.0           | 84.0        | 40.0       |
 
-[Open the 23 original readings](../sample-data/day-02-dht22-readings.csv)
+[Open the 23 original readings](../sandbox/sample-data/day-02-dht22-readings.csv)
 
 ### What changed during the run?
 
